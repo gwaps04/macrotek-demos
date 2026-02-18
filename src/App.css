@@ -1,3 +1,5 @@
+/* App.css */
+
 /* Base settings */
 #root {
   min-height: 100vh;
@@ -5,14 +7,13 @@
 
 body {
   margin: 0;
-  font-family: sans-serif;
-  background-color: #f8f9fa; /* Neutral background */
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
 }
 
 /* 1. MACROTEK HOME THEME (Purple) */
 .macrotek-gradient {
   min-height: 100vh;
-  /* Deep Purple -> Lighter Purple -> Hint of Gold */
   background: linear-gradient(135deg, #2e003e 0%, #662d91 60%, #ffd700 100%);
   color: white;
 }
@@ -20,7 +21,6 @@ body {
 /* 2. COFFEE SHOP THEME (Brown) */
 .coffee-theme {
   min-height: 100vh;
-  /* Dark Roast -> Medium Roast -> Cream */
   background: linear-gradient(135deg, #3e2723 0%, #795548 50%, #d7ccc8 100%);
   color: #fff;
 }
@@ -42,15 +42,36 @@ body {
   color: #662d91; 
 }
 
+/* CHATBOT SECTION STYLES */
+.bot-card {
+  border: none;
+  border-radius: 15px;
+  color: white !important;
+  transition: transform 0.3s ease;
+}
+
+.bot-card:hover {
+  transform: scale(1.02);
+}
+
+/* Professional Gradients */
+.gradient-bot-macro {
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+}
+
+.gradient-bot-edu {
+  background: linear-gradient(135deg, #00b09b 0%, #96c93d 100%);
+}
+
 .retail-theme {
   min-height: 100vh;
   background-color: #ffffff;
   color: #333;
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Clean, modern font */
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
 .retail-theme .text-danger {
-  color: #d32f2f !important; /* A professional, deep red */
+  color: #d32f2f !important;
 }
 
 .retail-theme .btn-danger {
@@ -59,5 +80,22 @@ body {
 }
 
 .retail-theme .btn-danger:hover {
-  background-color: #b71c1c; /* Darker red on hover */
+  background-color: #b71c1c;
+}
+/* Typing Indicator Animation */
+.typing-dots .dot {
+  width: 8px;
+  height: 8px;
+  background-color: #939598;
+  border-radius: 50%;
+  display: inline-block;
+  animation: bounce 1.4s infinite ease-in-out both;
+}
+
+.typing-dots .dot:nth-child(1) { animation-delay: -0.32s; }
+.typing-dots .dot:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes bounce {
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1.0); }
 }
