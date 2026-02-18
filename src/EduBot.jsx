@@ -32,7 +32,7 @@ const EduBot = () => {
             */}
             <div className="card-body p-0 h-100">
               <iframe
-                src="http://72.60.111.207:5678/webhook/163b1854-21bc-4d70-9ccd-5f5e4ea9d401/chat" 
+                src="http://n8n.macrotek-edubot.cloud:5678/webhook/163b1854-21bc-4d70-9ccd-5f5e4ea9d401/chat" 
                 style={{ width: '100%', height: '100%', border: 'none' }}
                 title="n8n EduBot"
                 allow="microphone"
